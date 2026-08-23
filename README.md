@@ -1,16 +1,21 @@
 <div align="center">
 
 # Hi there, I'm Aarav Shah 👋
-### ⚡ Backend Developer • Python Automator • Problem Solver
+
+<a href="https://github.com/Aaravshah2907">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=6366F1&center=true&vCenter=true&width=520&lines=Backend+Developer+%26+CLI+Architect;Python+Automation+%26+Data+Engineering;Knowledge+Graphs+%26+Spaced+Repetition;Exploring+Quantum+Computing" alt="Typing SVG" />
+</a>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Aaravshah2907&color=6366f1&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
+  <img src="https://img.shields.io/badge/Location-Mumbai%2C%20India-009688?style=for-the-badge&logo=google-maps&logoColor=white" alt="Location" />
+  <img src="https://img.shields.io/badge/Campus-BITS%20Pilani-E11D48?style=for-the-badge" alt="Campus" />
+</p>
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-aaravshah2907.github.io-4F46E5?style=for-the-badge&logo=google-chrome&logoColor=white)](https://aaravshah2907.github.io/Aarav-Portfolio/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Aarav_Shah-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/aarav-shah-208396232)
 [![Twitter](https://img.shields.io/badge/Twitter-@aaravshah29-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/aaravshah29)
 [![Email](https://img.shields.io/badge/Email-aaravshah0011@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aaravshah0011@gmail.com)
-
-<p align="center">
-  📍 <i>Based in Mumbai, India</i> • 🎓 <i>BITS Pilani</i> • 🔭 <i>Exploring Quantum Computing & CLI Tooling</i>
-</p>
 
 </div>
 
@@ -136,17 +141,20 @@
 ### 📊 GitHub Activity & Metrics
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Aaravshah2907&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aaravshah2907&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Aaravshah2907&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Graph" width="95%" />
 </div>
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Aaravshah2907&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</p>
+<br />
+
+<div align="center">
+  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=Aaravshah2907&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" />
+  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Aaravshah2907&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+</div>
 
 ---
 
 <div align="center">
   <sub>Designed & engineered by <a href="https://github.com/Aaravshah2907">Aarav Shah</a> • Star ⭐ if you find anything helpful!</sub>
 </div>
+
 
